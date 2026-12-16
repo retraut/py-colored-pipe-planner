@@ -1,0 +1,13 @@
+{
+  "name": "py-colored-pipe-planner",
+  "version": "0.1.1",
+  "title": "pY Colored Pipe Planner",
+  "author": "Local compatibility fork; original by asher_sky",
+  "description": "pY compatibility fork of Color Coded Pipe Planner by asher_sky. Preserves existing prototype names.",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base",
+    "py-colored-pipes >= 0.1.0",
+    "! color-coded-pipe-planner"
+  ]
+}
